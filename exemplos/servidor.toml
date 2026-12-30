@@ -1,0 +1,11 @@
+# vpn-gw: espera os clientes e encaminha para a rede interna
+[local]
+nome = "vpn-gw"
+id = 1
+endereco = "10.50.50.1/24"
+escuta = "192.168.56.60:51820"
+
+[[par]]
+nome = "cliente-linux"
+id = 50
+redes = ["10.50.50.50/32"]     # único IP interno que este cliente pode usar
